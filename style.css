@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+}
+
+.container{
+    width:600px;
+    max-width:95%;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    box-shadow:0 8px 30px rgba(0,0,0,.4);
+    text-align:center;
+    color:white;
+}
+
+footer{
+    margin-top:20px;
+    color:#cbd5e1;
+    font-size:14px;
+    text-align:center;
+}
+
+h1{
+    margin-bottom:25px;
+    font-size:2.5rem;
+}
+
+.time{
+    font-size:3rem;
+    font-weight:bold;
+    margin:25px 0;
+    letter-spacing:2px;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+}
+
+button{
+    border:none;
+    padding:12px 22px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+.start{
+    background:#22c55e;
+    color:white;
+}
+
+.pause{
+    background:#f59e0b;
+    color:white;
+}
+
+.lap{
+    background:#3b82f6;
+    color:white;
+}
+
+.reset{
+    background:#ef4444;
+    color:white;
+}
+
+.lap-container{
+    margin-top:30px;
+    text-align:left;
+}
+
+.lap-container h2{
+    margin-bottom:15px;
+}
+
+#laps{
+    max-height:250px;
+    overflow-y:auto;
+}
+
+#laps li{
+    list-style:none;
+    padding:12px;
+    margin-bottom:10px;
+    background:rgba(255,255,255,0.1);
+    border-radius:10px;
+}
+button{
+    position:relative;
+    overflow:hidden;
+    transition:all .3s ease;
+}
+
+button:hover{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 0 20px rgba(255,255,255,.3);
+}
+
+.container{
+    border:1px solid rgba(255,255,255,.15);
+}
+
+.time{
+    text-shadow:0 0 20px #38bdf8;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:600px){
+
+    .container{
+        width:95%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    .time{
+        font-size:2rem;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    button{
+        width:100%;
+    }
+}

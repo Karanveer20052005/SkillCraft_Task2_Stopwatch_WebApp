@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Stopwatch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⏱ Stopwatch Pro</h1>
+
+    <div class="time" id="display">
+        00:00:00:000
+    </div>
+
+    <div class="buttons">
+        <button class="start" onclick="startTimer()">Start</button>
+        <button class="pause" onclick="pauseTimer()">Pause</button>
+        <button class="lap" onclick="lapTimer()">Lap</button>
+        <button class="reset" onclick="resetTimer()">Reset</button>
+    </div>
+
+    <div class="lap-container">
+        <h2>Lap Records</h2>
+        <ul id="laps"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<footer>
+    Developed by Karanveer Singh 🚀
+</footer>
+</body>
+</html>
